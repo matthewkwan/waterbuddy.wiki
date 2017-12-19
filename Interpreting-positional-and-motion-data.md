@@ -1,7 +1,20 @@
 ## Positional Data
 ### Rotation Vector
 The rotation vector determines how the device is currently oriented compared to magnetic field of the earth - setting the phone FLAT with it pointing to the magnetic NORTH is defined as 0.
+
+(Below is from android documentation)
 Rotation vector uses information from the android system under TYPE_ROTATION_VECTOR sensor.
+The rotation vector represents the orientation of the device as a combination of an angle and an axis, in which the device has rotated through an angle θ around an axis <x, y, z>.
+
+The three elements of the rotation vector are <x*sin(θ/2), y*sin(θ/2), z*sin(θ/2)>, such that the magnitude of the rotation vector is equal to sin(θ/2), and the direction of the rotation vector is equal to the direction of the axis of rotation.
+
+The three elements of the rotation vector are equal to the last three components of a unit quaternion <cos(θ/2), x*sin(θ/2), y*sin(θ/2), z*sin(θ/2)>.
+Elements of the rotation vector are unitless. The x,y, and z axis are defined in the same way as the acceleration sensor.
+
+The reference coordinate system is defined as a direct orthonormal basis, where:
+X is defined as the vector product Y.Z (It is tangential to the ground at the device's current location and roughly points East).
+Y is tangential to the ground at the device's current location and points towards magnetic north.
+Z points towards the sky and is perpendicular to the ground.
 
 The values depicted on the app interface and exported CVS means:
 X: Rotation vector component along the x axis (x * sin(θ/2))
