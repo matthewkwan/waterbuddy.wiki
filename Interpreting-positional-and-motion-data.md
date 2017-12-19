@@ -10,8 +10,8 @@ Z: Rotation vector component along the z axis (z * sin(θ/2))
 (The W component of the quaternion is currently omitted for simplicity)
 Range of value of X/Y/Z: -1 to 1.
 
-# Motion Data
-## Angular Velocity
+## Motion Data
+### Angular Velocity
 The angular velocity data, as name suggests, reflects the current angular velocity along the X, Y and Z axes.
 Angular velocity uses information from the hardware sensor under TYPE_GYROSCOPE sensor.
 
